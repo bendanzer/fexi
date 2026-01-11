@@ -1,0 +1,23 @@
+[project]
+name = "fexi"
+version = "0.1.0"
+description = "My new data analysis project"
+authors = [
+    { name = "bendanzer", email = "ben.danzer@orbem.ai" }
+]
+dependencies = [
+    "ipykernel",
+    "pandas",
+    "numpy",
+    # Add other core dependencies here as needed
+    "matplotlib>=3.9.4",
+]
+requires-python = ">=3.9" # Or your desired Python version
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+# THIS IS CRUCIAL: Tell setuptools where your Python source code is
+[tool.setuptools]
+packages = ["src"] # This tells setuptools to find packages within the 'src' directory
